@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Agma.io Private Servers
 // @namespace    http://tampermonkey.net/
-// @version      1.7.2
+// @version      1.7.3
 // @description  Adds private servers to agma.io and persists selection
 // @author       Pisano
 // @match        https://agma.io/
@@ -220,7 +220,7 @@
     };
 
     const handleElementVisibility = () => {
-        const idsToHide = ['challengeInfoBox', 'game-tips'];
+        const idsToHide = ['game-tips'];
         const isPrivateActive = !!document.querySelector('#sectPRIV .server-table tr.active');
 
         idsToHide.forEach(id => {
